@@ -1,5 +1,5 @@
 // ─────────────────────────────────────────────────────────────────
-//   TİER JOINNER - Yapılandırma Dosyası (config.js)
+//   OPİFEX JOİNNER - Yapılandırma Dosyası (config.js)
 // ─────────────────────────────────────────────────────────────────
 // Kullanım:
 // 1. Aşağıdaki `accounts` listesine bağlanmasını istediğiniz hesapları ekleyin.

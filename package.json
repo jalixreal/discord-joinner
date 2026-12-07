@@ -1,10 +1,10 @@
 {
-  "name": "tier-joinner",
+  "name": "discord-joinner",
   "version": "1.0.0",
-  "description": "TİER JOINNER - Çoklu Token Ses Kanalı Bağlayıcı",
-  "main": "tier_joinner.js",
+  "description": "OPİFEX JOİNNER - Çoklu Token Discord Ses Kanalı Bağlayıcı",
+  "main": "opifex_joinner.js",
   "scripts": {
-    "start": "node tier_joinner.js",
+    "start": "node opifex_joinner.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],

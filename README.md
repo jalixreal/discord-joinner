@@ -1,13 +1,13 @@
 <div align="center">
 
-# TİER JOINNER
+# OPİFEX JOİNNER
 
 **Çoklu Token Discord Ses Kanalı Bağlayıcı (Node.js & Python)**
 
 ![Node.js](https://img.shields.io/badge/Node.js-22%2B-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![License](https://img.shields.io/badge/License-ISC-blue?style=for-the-badge)
-![Disclaimer](https://img.shields.io/badge/Ama%C3%A7-E%C4%9Fitim%20%26%20Test-red?style=for-the-badge)
+![Disclaimer](https://img.shields.io/badge/Ama%C3%A7-E%C4%9Fitim%20%26%20Test-8B5CF6?style=for-the-badge)
 
 </div>
 
@@ -39,9 +39,9 @@
 
 | Dosya | Açıklama |
 | :--- | :--- |
-| `tier_joinner.js` | Node.js sürümü (ek paket gerektirmez) |
-| `tier_joinner.py` | Python sürümü (`aiohttp` + `asyncio`) |
-| `TiER_JOINNER.bat` | Windows için tek tıkla Node.js başlatıcı |
+| `opifex_joinner.js` | Node.js sürümü (ek paket gerektirmez) |
+| `opifex_joinner.py` | Python sürümü (`aiohttp` + `asyncio`) |
+| `OPIFEX_JOINNER.bat` | Windows için tek tıkla Node.js başlatıcı |
 | `config.js` | Token, kanal ID ve mute/deaf yapılandırma dosyası |
 | `package.json` | Proje bilgileri ve `npm start` betiği |
 
@@ -50,10 +50,10 @@
 ### Node.js Sürümü (Önerilen)
 
 - **Gereksinim:** Node.js v22 veya üzeri
-- Windows'ta `TiER_JOINNER.bat` dosyasına çift tıklayabilir veya terminalden çalıştırabilirsiniz:
+- Windows'ta `OPIFEX_JOINNER.bat` dosyasına çift tıklayabilir veya terminalden çalıştırabilirsiniz:
 
 ```bash
-node tier_joinner.js
+node opifex_joinner.js
 ```
 
 ### Python Sürümü
@@ -62,7 +62,7 @@ node tier_joinner.js
 
 ```bash
 pip install aiohttp
-python tier_joinner.py
+python opifex_joinner.py
 ```
 
 ## `config.js` Yapılandırması
