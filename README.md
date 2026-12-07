@@ -6,7 +6,7 @@
 
 ![Node.js](https://img.shields.io/badge/Node.js-22%2B-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![License](https://img.shields.io/badge/License-ISC-blue?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
 ![Disclaimer](https://img.shields.io/badge/Ama%C3%A7-E%C4%9Fitim%20%26%20Test-8B5CF6?style=for-the-badge)
 
 </div>
@@ -91,3 +91,7 @@ module.exports = {
 
 > [!WARNING]
 > Bu depoyu çatallarken (*fork*) veya yerel olarak düzenlerken `config.js` ya da `tokens.txt` içine kendi tokenlerinizi yazdıysanız, değişiklikleri kesinlikle herkese açık bir depoya göndermeyin (`git push`).
+
+## Lisans
+
+Bu proje [MIT Lisansı](LICENSE) ile lisanslanmıştır.
