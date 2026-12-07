@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="630" viewBox="0 0 960 630">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0c12"/>
+      <stop offset="50%" stop-color="#12101f"/>
+      <stop offset="100%" stop-color="#0b0c12"/>
+    </linearGradient>
+    <radialGradient id="purpleGlow" cx="50%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bannerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c084fc"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="112%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+
+  <!-- Outer Canvas -->
+  <rect width="960" height="630" rx="14" fill="url(#bgGrad)"/>
+  <rect width="960" height="630" rx="14" fill="url(#purpleGlow)"/>
+
+  <!-- Terminal Window -->
+  <g filter="url(#shadow)">
+    <rect x="28" y="24" width="904" height="582" rx="12" fill="#11121c" stroke="#4c3575" stroke-width="1.5"/>
+    <!-- Title Bar -->
+    <path d="M29 36 a11 11 0 0 1 11 -11 h880 a11 11 0 0 1 11 11 v26 h-902 z" fill="#181928"/>
+    <line x1="29" y1="62" x2="931" y2="62" stroke="#31244d" stroke-width="1"/>
+    <!-- Window Dots -->
+    <circle cx="52" cy="44" r="6" fill="#ef4444"/>
+    <circle cx="72" cy="44" r="6" fill="#f59e0b"/>
+    <circle cx="92" cy="44" r="6" fill="#22c55e"/>
+    <!-- Window Title -->
+    <text x="480" y="48" text-anchor="middle" fill="#94a3b8" font-family="'Cascadia Mono', 'JetBrains Mono', Consolas, ui-monospace, monospace" font-size="13">OPİFEX JOİNNER — node opifex_joinner.js</text>
+  </g>
+
+  <!-- Terminal Content -->
+  <g font-family="'Cascadia Mono', 'JetBrains Mono', Consolas, ui-monospace, monospace" font-size="13.5" style="white-space: pre;">
+    <text x="54" y="92" fill="url(#bannerGrad)" style="white-space: pre;">&#160;&#160;╔════════════════════════════════════════════════════╗</text>
+    <text x="54" y="109" fill="url(#bannerGrad)" style="white-space: pre;">&#160;&#160;║&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;║</text>
+    <text x="54" y="126" fill="url(#bannerGrad)" style="white-space: pre;">&#160;&#160;║&#160;&#160;&#160;&#160;&#160;██████╗&#160;██████╗&#160;██╗███████╗███████╗██╗&#160;&#160;██╗&#160;&#160;&#160;&#160;║</text>
+    <text x="54" y="143" fill="url(#bannerGrad)" style="white-space: pre;">&#160;&#160;║&#160;&#160;&#160;&#160;██╔═══██╗██╔══██╗██║██╔════╝██╔════╝╚██╗██╔╝&#160;&#160;&#160;&#160;║</text>
+    <text x="54" y="160" fill="url(#bannerGrad)" style="white-space: pre;">&#160;&#160;║&#160;&#160;&#160;&#160;██║&#160;&#160;&#160;██║██████╔╝██║█████╗&#160;&#160;█████╗&#160;&#160;&#160;╚███╔╝&#160;&#160;&#160;&#160;&#160;║</text>
+    <text x="54" y="177" fill="url(#bannerGrad)" style="white-space: pre;">&#160;&#160;║&#160;&#160;&#160;&#160;██║&#160;&#160;&#160;██║██╔═══╝&#160;██║██╔══╝&#160;&#160;██╔══╝&#160;&#160;&#160;██╔██╗&#160;&#160;&#160;&#160;&#160;║</text>
+    <text x="54" y="194" fill="url(#bannerGrad)" style="white-space: pre;">&#160;&#160;║&#160;&#160;&#160;&#160;╚██████╔╝██║&#160;&#160;&#160;&#160;&#160;██║██║&#160;&#160;&#160;&#160;&#160;███████╗██╔╝&#160;██╗&#160;&#160;&#160;&#160;║</text>
+    <text x="54" y="211" fill="url(#bannerGrad)" style="white-space: pre;">&#160;&#160;║&#160;&#160;&#160;&#160;&#160;╚═════╝&#160;╚═╝&#160;&#160;&#160;&#160;&#160;╚═╝╚═╝&#160;&#160;&#160;&#160;&#160;╚══════╝╚═╝&#160;&#160;╚═╝&#160;&#160;&#160;&#160;║</text>
+    <text x="54" y="228" fill="url(#bannerGrad)" style="white-space: pre;">&#160;&#160;║&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;║</text>
+    <text x="54" y="245" fill="#c4b5fd" style="white-space: pre;">&#160;&#160;║&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;J&#160;O&#160;I&#160;N&#160;N&#160;E&#160;R&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;║</text>
+    <text x="54" y="262" fill="#e2e8f0" style="white-space: pre;">&#160;&#160;║&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;Çoklu&#160;Token&#160;Kanal&#160;Bağlayıcı&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;║</text>
+    <text x="54" y="279" fill="url(#bannerGrad)" style="white-space: pre;">&#160;&#160;║&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;║</text>
+    <text x="54" y="296" fill="url(#bannerGrad)" style="white-space: pre;">&#160;&#160;╚════════════════════════════════════════════════════╝</text>
+    <text x="54" y="328" fill="#4ade80" style="white-space: pre;">&#160;&#160;[✓]&#160;config.js&#160;yüklendi&#160;(3&#160;hesap).&#160;Doğrudan&#160;bağlanılıyor...</text>
+    <text x="54" y="356" fill="#facc15" style="white-space: pre;">&#160;&#160;[*]&#160;3&#160;token&#160;doğrulanıyor...</text>
+    <text x="54" y="376" fill="#4ade80" style="white-space: pre;">&#160;&#160;[✓]&#160;#1&#160;Giriş&#160;başarılı:&#160;ornek_hesap_1&#160;(100000000000000001)</text>
+    <text x="54" y="396" fill="#4ade80" style="white-space: pre;">&#160;&#160;[✓]&#160;#2&#160;Giriş&#160;başarılı:&#160;ornek_hesap_2&#160;(100000000000000002)</text>
+    <text x="54" y="416" fill="#4ade80" style="white-space: pre;">&#160;&#160;[✓]&#160;#3&#160;Giriş&#160;başarılı:&#160;ornek_hesap_3&#160;(100000000000000003)</text>
+    <text x="54" y="444" fill="#facc15" style="white-space: pre;">&#160;&#160;[*]&#160;config.js&#160;kanal&#160;eşleşmeleri&#160;kontrol&#160;ediliyor...</text>
+    <text x="54" y="464" fill="#4ade80" style="white-space: pre;">&#160;&#160;[✓]&#160;Kanal&#160;bulundu:&#160;#Genel-Sohbet&#160;(Tür:&#160;2,&#160;Sunucu:&#160;200000000000000001)</text>
+    <text x="54" y="484" fill="#4ade80" style="white-space: pre;">&#160;&#160;[✓]&#160;Kanal&#160;bulundu:&#160;#Oyun-Odasi&#160;&#160;&#160;(Tür:&#160;2,&#160;Sunucu:&#160;200000000000000001)</text>
+    <text x="54" y="512" fill="#facc15" style="white-space: pre;">&#160;&#160;[*]&#160;3&#160;hesap&#160;kanallara&#160;bağlanıyor...</text>
+    <text x="54" y="532" fill="#4ade80" style="white-space: pre;">&#160;&#160;[✓]&#160;ornek_hesap_1&#160;-&gt;&#160;#Genel-Sohbet&#160;kanalına&#160;bağlandı!&#160;(Mute:&#160;Açık,&#160;Deaf:&#160;Açık)</text>
+    <text x="54" y="552" fill="#4ade80" style="white-space: pre;">&#160;&#160;[✓]&#160;ornek_hesap_2&#160;-&gt;&#160;#Genel-Sohbet&#160;kanalına&#160;bağlandı!&#160;(Mute:&#160;Açık,&#160;Deaf:&#160;Açık)</text>
+    <text x="54" y="572" fill="#4ade80" style="white-space: pre;">&#160;&#160;[✓]&#160;ornek_hesap_3&#160;-&gt;&#160;#Oyun-Odasi&#160;kanalına&#160;bağlandı!&#160;&#160;&#160;(Mute:&#160;Açık,&#160;Deaf:&#160;Açık)</text>
+    <text x="54" y="598" fill="#38bdf8" style="white-space: pre;">&#160;&#160;[*]&#160;Hesaplar&#160;kanalda&#160;aktif&#160;tutuluyor.&#160;Çıkmak&#160;için&#160;Ctrl+C&#160;basın.</text>
+  </g>
+</svg>

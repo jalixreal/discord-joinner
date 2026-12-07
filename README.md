@@ -24,6 +24,12 @@
 
 ---
 
+## Önizleme
+
+<div align="center">
+  <img src="preview.svg" alt="OPİFEX JOİNNER Terminal Önizleme" width="100%" />
+</div>
+
 ## Özellikler
 
 - **Çift Çalışma Modu (Otomatik & Etkileşimli):**
